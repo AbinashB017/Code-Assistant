@@ -1,0 +1,25 @@
+Enter your prompt:,Response:,timestamp
+hi who are you,,2026-02-04 18:31:44.363227
+give me  c++ code for swapping two numbers,"'
+Hello! My name is Cody, I'm a code teaching assistant created by Abinash. Sure, I can help you with the C++ code for swapping two numbers. Here it is:
+```
+int main() {
+    int x = 10;
+    int y = 20;
+    
+    std::cout << ""Before swap: x = "" << x << "", y = "" << y << std::endl;
+    
+    // Swap the values of x and y
+    int temp = x;
+    x = y;
+    y = temp;
+    
+    std::cout << ""After swap: x = "" << x << "", y = "" << y << std::endl;
+    return 0;
+}
+```
+This code uses the `int` type for both variables, which means they will be used to store integers. The `main()` function is the entry point of the program, and it contains two variables: `x` and `y`, initialized with the values 10 and 20 respectively. The `std::cout` statement is used to print a message to the console before and after swapping the values.
+
+The `temp` variable is used to store the value of `x` before it is swapped, and the variables `x` and `y` are used to swap their values. The swapped values are then printed to the console using the same `std::cout` statement.
+
+I hope this helps! Let me know if you have any questions or need further clarification.",2026-02-04 18:36:15.305705
